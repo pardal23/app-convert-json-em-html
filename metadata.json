@@ -1,0 +1,5 @@
+{
+  "name": "JSON to HTML Converter",
+  "description": "A developer tool to convert JSON data into formatted HTML structures and JavaScript code with live preview capabilities.",
+  "requestFramePermissions": []
+}
